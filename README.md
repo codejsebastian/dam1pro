@@ -20,18 +20,18 @@ dam1pro/
 ├── ut3/
 └── ...
 
-📋 Índice de Unidades y Actividades
-Unidad 01: Introducción a Java
+📋 Índice de unidades de trabajo y actividades.
+Unidad de trabajo 1. Conceptos básicos.
 [x] Actividad 01: Hola Mundo y estructura básica (Ant) — ./unidad-01-introduccion/actividad-01-hola-mundo
-
 [ ] Actividad 02: Variables, tipos de datos y operadores (Ant) — ./unidad-01-introduccion/actividad-02-variables
 
-Unidad 02: Estructuras de Control
+Unidad de trabajo 2. programación estructurada y modular.
 [ ] Actividad 01: Condicionales (if-else, switch) (Maven) — ./unidad-02-estructuras-control/actividad-01-condicionales
-
 [ ] Actividad 02: Bucles (for, while) (Maven) — ./unidad-02-estructuras-control/actividad-02-bucles
 
-Unidad 03: Programación Orientada a Objetos (POO)
+Unidad de trabajo 3: Tipos de datos compuestos.
+  - Arrays.
+  - Strings.
 [ ] Actividad 01: Clases, objetos y constructores (Maven) — ./unidad-03-poo/actividad-01-clases
 
 🚀 Cómo abrir los proyectos en NetBeans
