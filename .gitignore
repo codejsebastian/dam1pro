@@ -1,0 +1,27 @@
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.log
+
+# permitir archivos de librerías .jar locales dentro de la carpeta lib
+!lib/*.jar
+
+# Carpetas de compilación y distribución de NetBeans (Ant, Maven y Gradle)
+build/
+dist/
+target/
+.gradle/
+
+# Archivos privados y temporales específicos de NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
